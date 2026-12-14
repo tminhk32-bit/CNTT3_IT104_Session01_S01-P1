@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>Địa chỉ</th>
+                <th>Ai mở được</th>
+                <th>Trình duyệt hiện gì</th>
+                <th>Vì Sao</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>A</td>
+                <td>Chỉ máy có tệp ở đúng đường dẫn đó.</td>
+                <td>Trên máy Vy: Trang "Đăng ký phòng tự học".
+                    Trên máy người khác: Trang báo lỗi tệp không tồn tại.</td>
+                <td>Giao thức file:/// chỉ ra lệnh cho trình duyệt tìm tệp cục bộ ngay trên ổ đĩa D của máy khách đang mở, không đi qua mạng Internet nên máy khác không thể truy cập tệp trên máy Vy.</td>
+            </tr>
+            <tr>
+                <td>B</td>
+                <td>Bất kỳ ai có kết nối Internet và trình duyệt web.</td>
+                <td>Trang "Đăng ký phòng tự học".</td>
+                <td>Tệp đã được đưa lên máy chủ công cộng thông qua giao thức https:// và đường dẫn tới tệp index.html hoàn toàn chính xác.</td>
+            </tr>
+            <tr>
+                <td>C</td>
+                <td>Bất kỳ ai có kết nối Internet đều truy cập được tới máy chủ, nhưng đều nhận kết quả lỗi.</td>
+                <td>Trang báo lỗi không tìm thấy trang.</td>
+                <td>Tên miền máy chủ đúng nhưng tên tệp ở phần đường dẫn bị gõ sai chính tả, khiến máy chủ không tìm thấy tài nguyên tương ứng để trả về.</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
